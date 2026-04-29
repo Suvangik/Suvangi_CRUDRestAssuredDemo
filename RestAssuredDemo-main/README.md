@@ -1,2 +1,0 @@
-# RestAssuredDemo
-RestAssuredDemo
